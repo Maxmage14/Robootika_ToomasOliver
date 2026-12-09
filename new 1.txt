@@ -1,0 +1,32 @@
+if serial=open:
+print valma
+init:
+	if bmi=ok
+	print ok
+	if bmi=not ok
+	print not ok
+
+if bmi=ok:
+	take x give name x;
+	take y give name y;
+	take z give name z;
+	if x>1:
+		print edasi
+	else if -1<x<1
+		print paigal
+	else if x<-1
+		print tagasi
+	if y>1:
+		print üles
+	else if -1<y<1
+		print paigal
+	else if y<-1
+		print alla
+	if z1:
+		print paremale
+	else if -1<z1
+		print otse
+	else if z-1
+		print vasakule
+	else
+		kõik tee on katki
